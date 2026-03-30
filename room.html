@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Room</title>
+        <style>
+            body{
+                background-image: url('room.jpg.jpeg');
+                background-repeat: no-repeat;
+                background-size: cover;
+            }
+           h1{
+                font-family: Algerian;
+            font-weight: bold;
+            text-align: center;
+            color: blanchedalmond;
+            font-size: 40px;
+            }
+            nav{
+            background-color: rgba(0, 0, 0, 0.73);
+            font-size: 20px;
+            font-weight: bold;
+            text-align: center;
+            display: flex;
+            justify-content: space-between;
+               
+      }
+      
+      nav a {
+            margin-left:50px; 
+            margin-right: 50px;
+            color: bisque;
+            text-decoration: none;
+      }
+      nav a :hover{
+        color:gold;
+      }
+      .im{
+        display: flex;
+        justify-content: space-between;
+        margin-left: 100px;
+        margin-right: 100px;
+      }
+      .image{
+        height: 300px;
+        width: 300px;
+        border: 2px solid black;
+        border-radius: 20px;
+        box-shadow: 5px 5px 5px 5px black;
+        transition: all 0.3s ease;
+      }
+      .image:hover{
+    transform: scale(1.1);
+      }
+      .para{
+        display: flex;
+        justify-content: space-between;
+        margin-left: 150px;
+        margin-right: 100px;
+        text-align: center;
+      }
+      
+        </style>
+    </head>
+    <body>   
+       <nav>
+            <p style="font-family: Old English Text MT; color: bisque;">&nbsp;&nbsp;Guest House</p>
+            <a href="index.html"><p>Index</p></a>
+            <a href="about.html"><p>About</p></a>
+            <a href="room.html"><p>Rooms</p></a>
+            <a href="service.html"><p>Service</p></a>
+            <a href="gallery.html"><p>Gallery</p></a>
+             <a href="contact.html"><p>Contact</p></a>
+
+        </nav>
+
+        <h1>Rooms<hr style="color: bisque;" width="30%" >
+            <br><br><br>
+            <div class="im">
+                <img class="image" src="R1.jpg.jpeg" alt="room pic.">
+                
+                <img class="image" src="R2.jpg.jpeg" alt="room pic.">
+               
+                <img class="image" src="R3.jpg.jpeg" alt="room pic.">
+                <img class="image" src="R4.jpg.jpeg" alt="room pic.">
+            </div>
+            <div class="para">
+                <p>Single Room</p> <br>
+                <p>Double Room</p>     <br>                              
+                <p>Deluxe Room</p><br>
+                <p>Family Suite</p><br>
+
+            </div>
+
+    </body>
+</html>

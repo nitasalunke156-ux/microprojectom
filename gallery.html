@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Attractive Gallery</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial;
+            overflow: hidden;
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-color: black;
+        }
+        
+        .main {
+            width: 95%;
+            height: 90vh;
+            margin: auto;
+            padding: 10px;
+            border-radius: 20px;
+            background: rgba(39, 35, 35, 0.1);
+            box-shadow: 0 0 20px rgba(0,0,0,0.3);
+        }
+        .row {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+
+            height: 30%;
+            margin: 10px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(214, 195, 147, 0.3);
+        }
+       
+        .row img {
+            width: 20%;
+            height: 90%;
+            border-radius: 10px;
+            transition: 0.3s;
+            margin: 40px;
+            box-shadow: 0 5px 5px;
+                        box-shadow: 0 5px 15px rgb(244, 226, 180);
+
+        }
+
+        .row img:hover {
+            transform: scale(1.1) ;
+        }
+         h1{
+                font-family: Algerian;
+            font-weight: bold;
+            text-align: center;
+            color: blanchedalmond;
+            font-size: 40px;
+            }
+            nav{
+            background-color: rgba(0, 0, 0, 0.73);
+            font-size: 20px;
+            font-weight: bold;
+            text-align: center;
+            display: flex;
+            justify-content: space-between;
+               
+      }
+      nav a {
+            margin-left:50px; 
+            margin-right: 50px;
+            color: bisque;
+            text-decoration: none;
+      }
+      nav a :hover{
+        color:gold;
+      }
+      h3{
+        text-align: center;
+        color: blanchedalmond;
+      }
+
+    </style>
+</head>
+
+<body>
+    <nav>
+            <p style="font-family: Old English Text MT; color: bisque;">&nbsp;&nbsp;Guest House</p>
+            <a href="index.html"><p>Index</p></a>
+            <a href="about.html"><p>About</p></a>
+            <a href="room.html"><p>Rooms</p></a>
+            <a href="service.html"><p>Service</p></a>
+            <a href="gallery.html"><p>Gallery</p></a>
+             <a href="contact.html"><p>Contact</p></a>
+
+        </nav>
+
+<h1>✨ Image Gallery ✨</h1>
+<hr style=" color: bisque;">
+
+<div class="main">
+            <h3>Foods</h3><hr style="width: 10%; color: bisque;">
+    <div class="row row1">
+        <img src="pic1.jpg">
+        <img src="pic2.jpg">
+        <img src="pic3.jpg">
+        <img src="pic4.jpg">
+    </div>   
+         <h3>Shopping</h3><hr style="width: 10%; color: bisque;">
+    <div class="row row2">
+        <img src="pic5.jpg.">
+        <img src="pic6.jpg">
+        <img src="pic7.jpg">
+        <img src="pic8.jpg">
+    </div>       
+         
+
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>About Page</title>
+        <style>
+            body{
+                background-image:url('gallery.jpg') ;
+                background-repeat: no-repeat;
+                background-size: cover
+            }
+           h1{
+                font-family: Algerian;
+            font-weight: bold;
+            text-align: center;
+            background-color: aliceblue;
+            width: 20%;
+            border-radius: 10px;
+            color: rgb(31, 17, 228);
+            font-size: 40px;
+            }
+            nav{
+            background-color: rgba(0, 0, 0, 0.73);
+            font-size: 20px;
+            font-weight: bold;
+            text-align: center;
+            display: flex;
+            justify-content: space-between;
+               
+      }
+      nav a {
+            margin-left:50px; 
+            margin-right: 50px;
+            color: bisque;
+            text-decoration: none;
+      }
+      nav a :hover{
+        color:gold;
+      }
+       
+        .form-container {
+            width: 350px;
+            margin: auto;
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.858);
+            border-radius: 10px;
+            box-shadow: 0 0 10px gray;
+        }
+        h2 {
+            text-align: center;
+        }
+        input, select {
+            width: 100%;
+            padding: 8px;
+            margin: 8px 0;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+        button {
+            width: 100%;
+            padding: 10px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+        button:hover {
+            background-color: #45a049;
+        }
+    </style>
+      </style>
+    </head>
+    <body>        
+        <nav>
+            <p style="font-family: Old English Text MT; color: bisque;">&nbsp;&nbsp;Guest House</p>
+            <a href="index.html"><p>Index</p></a>
+            <a href="about.html"><p>About</p></a>
+            <a href="room.html"><p>Rooms</p></a>
+            <a href="service.html"><p>Service</p></a>
+            <a href="gallery.html"><p>Gallery</p></a>
+             <a href="contact.html"><p>Contact</p></a>
+
+        </nav>
+       <center> <h1>Contact Us</h1><hr style="color: rgb(31, 18, 211);" width="20%"  ></center>
+
+      <div class="form-container">
+    <h2>Booking Form</h2>
+
+    <form>
+        <label>Name:</label>
+        <input type="text" placeholder="Enter your name" required>
+
+        <label>Contact Number:</label>
+        <input type="tel" placeholder="Enter your contact number" required>
+
+        <label>Check-in Date:</label>
+        <input type="date" required>
+
+        <label>Check-out Date:</label>
+        <input type="date" required>
+
+        <label>Number of Guests:</label>
+        <input type="number" min="1" required>
+
+        <label>Room Type:</label>
+        <select required>
+            <option value="">Select Room Type</option>
+            <option>Single</option>
+            <option>Double</option>
+            <option>Family</option>
+        </select>
+
+        <button type="submit">Book Now</button>
+    </form>
+</div>
